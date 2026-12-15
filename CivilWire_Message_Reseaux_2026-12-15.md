@@ -132,14 +132,41 @@ contact@impactlitigationlab.org · civilwire.org
 
 ## Note : les chiffres
 
-Aucun chiffre dans ces messages, exprès.
+Aucun chiffre dans ces messages, et maintenant je sais pourquoi.
 
-La lettre de septembre annonce 377 organisations dans 125 pays, dont 190 ligues FIDH
-dans 117 pays, collecte sur 251 des 377.
+J'ai compté dans la base de production, c'est-à-dire dans ce que le site sert
+vraiment. Correction de ce que je t'avais dit ce matin : les 293 organisations dans
+126 pays venaient d'un fichier du code (`src/data/fidh-members.ts`), pas de l'index.
 
-En comptant dans le code aujourd'hui : 293 organisations dans 126 pays, dont 192
-FIDH.
+| Source | Organisations | Pays | Ligues FIDH |
+|---|---|---|---|
+| Lettre du 26 septembre | 377 | 125 | 190 dans 117 pays |
+| `src/data/fidh-members.ts` | 293 | 126 | — |
+| **Base de production, 15 décembre** | **311** | **115** | **151 dans 100 pays** |
+| Page d'accueil du site (en dur) | — | 112 | — |
 
-Les deux ne peuvent pas être vrais. Soit septembre comptait autre chose, soit le
-compte actuel rate quelque chose. Si tu veux un chiffre dans le message, je tranche
-avant.
+Le 377 de septembre, c'est le nombre de **lignes** dans `wire_sources` (378
+aujourd'hui), doublons et organisations inactives compris. Le vrai nombre
+d'organisations distinctes est 311 : la table contient **25 doublons exacts** — même
+nom, même pays, même flux, presque tous du côté EDRi, visiblement un import passé
+deux fois — plus 5 quasi-doublons où le pays ou le réseau diffère (Access Now,
+Amnesty, Mnemonic, Open Future, Truth Hounds).
+
+### Le point qui compte pour cette lettre
+
+La lettre de septembre dit à Alexis : « La totalité des organisations membres de la
+FIDH y figure désormais : cent quatre-vingt-dix ligues dans cent dix-sept pays. »
+
+La base en contient **151, dans 100 pays**. Ce n'est pas la totalité.
+
+Je ne sais pas si l'écart vient de ligues jamais ajoutées, de ligues retirées depuis,
+ou d'un décompte de septembre qui comptait les lignes plutôt que les organisations.
+Mais tu ne peux pas écrire de nouveau à la FIDH sans le savoir : la première lettre
+lui a annoncé qu'elle y était en entier, et c'est faux aujourd'hui.
+
+Donc, avant d'envoyer : soit on ajoute les ligues manquantes, soit la nouvelle lettre
+dit simplement « une partie des ligues » sans chiffre. Dis-moi ce que tu préfères.
+
+Les deux autres choses, séparément : les 25 doublons (une migration courte, ils sont
+aussi interrogés deux fois à chaque collecte), et le « 112 COUNTRIES COVERED » écrit
+en dur sur la page d'accueil alors que la base en donne 115.
