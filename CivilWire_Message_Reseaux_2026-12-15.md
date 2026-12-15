@@ -1,4 +1,4 @@
-# CivilWire — demander leur accord aux réseaux
+# CivilWire — messages aux réseaux
 
 15 décembre 2026
 
@@ -12,19 +12,33 @@ Cher Alexis,
 
 Contente de t'avoir vu à l'AEP.
 
-Je t'avais écrit en septembre au sujet de CivilWire. L'index rassemble par ordre
-chronologique ce que publient les organisations de la société civile, et chaque
-entrée renvoie au document d'origine sur leur site. Rien n'est reproduit, rien n'est
-réécrit.
+Je t'avais écrit en septembre au sujet de CivilWire. C'est une idée que j'ai depuis
+longtemps : faire remonter au même endroit tout ce que publie la société civile, et
+surtout ce que publient les petites organisations.
+
+Les grandes ONG ont leurs canaux, leurs attachés de presse, leurs listes de
+diffusion. Une ligue nationale qui sort un rapport le met sur son site, et il n'en
+sort pas. Il n'est pas repris, il n'est pas traduit, et six mois plus tard il est
+introuvable. Pendant ce temps la désinformation sur les mêmes sujets circule
+partout. L'écart n'est pas un écart d'exactitude, c'est un écart de vitesse et
+d'accessibilité.
+
+CivilWire est un fil : ce que publient les organisations, par ordre chronologique,
+toutes ensemble, la petite ligue à côté de la grande fédération. Chaque entrée
+renvoie au document d'origine sur le site de l'organisation qui l'a produit. Rien
+n'est reproduit, rien n'est réécrit.
+
+Six langues, dont l'arabe, le persan et l'ukrainien, donc un rapport publié dans une
+langue est atteignable depuis les autres. Chaque dépêche a un identifiant de
+citation permanent et une copie déposée à l'Internet Archive, pour qu'un rapport
+reste citable même si le site de l'organisation ferme.
 
 Les ligues FIDH y sont parce que la FIDH les a admises. Je n'évalue pas les
 organisations une par une, je m'appuie sur votre admission. Est-ce que ça vous va ?
+Si non, on retire, tout ou une ligue en particulier, sans justification et sans date
+limite.
 
-Si non, on retire — tout, ou une ligue en particulier. Sans justification et sans
-date limite. Une ligue peut aussi demander à ne pas être traduite, et seuls ses mots
-apparaissent.
-
-Et si tu vois des erreurs, dis-le moi.
+Et si tu vois des erreurs, ou une ligue qui manque, dis-le moi.
 
 Bien à toi,
 Jeanne
@@ -38,19 +52,32 @@ Jeanne
 Chère [prénom],
 
 Je vous écris au sujet de CivilWire (civilwire.org), publié par Impact Litigation
-Lab. L'index rassemble par ordre chronologique ce que publient les organisations de
-la société civile, et chaque entrée renvoie au document d'origine sur leur site.
-Rien n'est reproduit, rien n'est réécrit.
+Lab. C'est une idée que j'ai depuis longtemps : faire remonter au même endroit tout
+ce que publie la société civile, et surtout ce que publient les petites
+organisations.
+
+Les grandes ONG ont leurs canaux, leurs attachés de presse, leurs listes de
+diffusion. Une organisation nationale qui sort un rapport le met sur son site, et il
+n'en sort pas. Il n'est pas repris, il n'est pas traduit, et six mois plus tard il
+est introuvable. Pendant ce temps la désinformation sur les mêmes sujets circule
+partout.
+
+CivilWire est un fil : ce que publient les organisations, par ordre chronologique,
+toutes ensemble, la petite structure à côté de la grande. Chaque entrée renvoie au
+document d'origine sur le site de l'organisation qui l'a produit. Rien n'est
+reproduit, rien n'est réécrit.
+
+Six langues, dont l'arabe, le persan et l'ukrainien, donc un rapport publié dans une
+langue est atteignable depuis les autres. Chaque dépêche a un identifiant de
+citation permanent et une copie déposée à l'Internet Archive, pour qu'un rapport
+reste citable même si le site de l'organisation ferme.
 
 Des organisations de votre réseau y sont parce que votre réseau les a admises. Je
 n'évalue pas les organisations une par une, je m'appuie sur votre admission. Est-ce
-que cela vous va ?
+que cela vous va ? Si non, on retire, tout ou une organisation en particulier, sans
+justification et sans date limite.
 
-Si non, on retire — tout, ou une organisation en particulier. Sans justification et
-sans date limite. Une organisation peut aussi demander à ne pas être traduite, et
-seuls ses mots apparaissent.
-
-Et si vous voyez des erreurs, dites-le moi.
+Et si vous voyez des erreurs, ou une organisation qui manque, dites-le moi.
 
 Bien à vous,
 
@@ -68,19 +95,31 @@ contact@impactlitigationlab.org · civilwire.org
 Dear [name],
 
 I am writing about CivilWire (civilwire.org), published by Impact Litigation Lab.
-The index brings together in chronological order what civil society organisations
-publish, and each entry links back to the original document on their own site.
-Nothing is reproduced, nothing is rewritten.
+It comes from an idea I have had for a long time: to bring together in one place
+everything civil society publishes, and above all what the smaller organisations
+publish.
+
+Large NGOs have their own channels, press officers and mailing lists. A national
+organisation that puts out a report posts it on its site, and it goes no further. It
+is not picked up, it is not translated, and six months later it cannot be found.
+Meanwhile disinformation on the same subjects travels everywhere.
+
+CivilWire is a wire: what organisations publish, in chronological order, all
+together, the small group next to the large one. Each entry links back to the
+original document on the site of the organisation that produced it. Nothing is
+reproduced, nothing is rewritten.
+
+Six languages, including Arabic, Persian and Ukrainian, so a report published in one
+language can be reached from the others. Each dispatch has a permanent citation
+identifier and a copy deposited with the Internet Archive, so a report stays citable
+even if the organisation's site closes.
 
 Organisations in your network are there because your network admitted them. I do not
 assess organisations one by one, I rely on your admission. Is that all right with
-you?
+you? If not, we take them out, the whole network or one organisation, with no reason
+needed and no deadline.
 
-If not, we take them out — the whole network, or one organisation. No reason needed,
-no deadline. An organisation can also ask not to be translated, in which case only
-its own words appear.
-
-And if you see anything wrong, tell me.
+And if you see anything wrong, or an organisation missing, tell me.
 
 Best,
 
